@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 20px;
+    background: #eef;
+}
+
+#cityInput {
+    padding: 8px;
+    font-size: 16px;
+}
+
+#search {
+    padding: 8px 12px;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+#weatherResult {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
